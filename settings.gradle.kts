@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "HiShootTemplateStudio"
+rootProject.name = "HiShootEditor"
 include(":app")
