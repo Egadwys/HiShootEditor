@@ -1,0 +1,2 @@
+# HishootEditor
+Hishoot template editor
