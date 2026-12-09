@@ -13,6 +13,12 @@ Aplikasi Android untuk membuat dan mengatur template [HiShoot3i](https://play.go
 - **Lapisan opsional dibuat otomatis**: `shadow.png` dan `glare.png` kosong (transparan) serta `preview.png` dari komposit kanvas.
 - **Tema**: mengikuti sistem, terang, gelap, atau AMOLED.
 
+
+<p align="center">
+  <img src="document/preview.jpg" alt="Pratinjau HiShoot Editor" width="240">
+</p>
+
+
 ## Alur singkat
 
 1. Buka `.htz` yang sudah ada, atau muat `frame.png` untuk membuat template baru.
@@ -80,6 +86,7 @@ app/src/main/java/com/egadwys/hishoot/editor/
   Template.kt            Model dan validasi template.json
   Sample.kt              Contoh bawaan yang digambar lewat kode
 tools/hishoot.py         Alat bantu CLI
+document/                Contoh template, screenshot uji, dan pratinjau
 ```
 
 Dibangun dengan Kotlin, Jetpack Compose (Material 3), dan Gradle (AGP 8.5.2, Kotlin 2.0.21).
